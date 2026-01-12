@@ -1,0 +1,25 @@
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SastoSale</title>
+
+    {% load django_vite %}
+
+    {% vite_hmr_client %}
+
+    <script type="module">
+        import RefreshRuntime from 'http://localhost:5173/static/dist/@react-refresh'
+        RefreshRuntime.injectIntoGlobalHook(window)
+        window.$RefreshReg$ = () => {}
+        window.$RefreshSig$ = () => (type) => type
+        window.__vite_plugin_react_preamble_installed__ = true
+    </script>
+
+    {% vite_asset 'src/main.tsx' %}
+</head>
+<body>
+
+
+    <div id="app" data-page="{{ page }}"></div>
+</body>
+</html>

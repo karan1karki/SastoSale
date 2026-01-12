@@ -1,0 +1,46 @@
+### Django and react -- connection 
+
+    # Cors_Header -> client side and server side are unstable during deployment
+    #Inertiajs --> Hosting part are checked through internal system and supporting the server of react -- We prefer this one
+
+### Django Installation guide
+    # python -m venv <Enviroment_Name> --> setting up enviroment File
+    # Django-admin startproject <App_Name> --> starting django project
+    # Django-admin startapp <App_Name> --> starting django app
+    # pip install django django-vite django-inertia --> inertiaJs for frontent Connection
+    
+### MYSQL_CLIENT & MYSQL_WORKBENCH ON PYTHON/DJANGO
+    # pip install mysqlclient --> supporting sql server 
+    
+### React Installation guide
+    # npm install vite@latest <App-Name> --> installing and starting react file
+        -React
+        -typescript/react-router
+        -rolldown -- No
+        - npm run dev -- Yes
+    # npm install tailwindcss postcss autoprefixer --> Starting design instead of css or manually using CSS of styles 
+    # npm install @inertiaJs/react @inertiaJs/Progress
+    
+### SastoSale -- Daraz clone
+    
+    users = {
+        "Admin/Owner" --> CRUD Operation, Models , Permsissions, feedback_list , Settings, Point_of_Sales, Staff_Management , Customer_Management, Access_Controller, 
+        "Staff" --> Discount_Management, Offer_list, Product_controller, Billing_Management, Customer_feedback, Delivery_Management, price_management
+        "Customer" --> Order , Location_access, List_of_Products, Bill_List, 
+    }
+    User_Data = {
+        Name , Username, valid_email, gender, Date_of_Birth, Password, Comfirm_password, Terms_and_conditions
+    }
+    Categories = {
+        Technical, Devices, Book, Furnitures, Gadgets, Clothes, 
+    }
+    Products = {
+        All Items
+    }
+    Recommendation = {
+        suggest_through_user_age, suggest_through_time_at_certain_viewed, suggest_through_last_view_price, 
+    }
+    Location and Maps = React_Leaflet
+    UI/UX = same as daraz app or own design
+    
+    

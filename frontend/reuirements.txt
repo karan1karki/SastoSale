@@ -1,0 +1,2 @@
+inertiajs/react
+intertiajs/progress
